@@ -1,5 +1,5 @@
 {
-  "name": "google-jules-mcp",
+  "name": "@iflow-mcp/google-jules-mcp",
   "version": "1.0.0",
   "description": "MCP server for Google Jules integration - automate tasks, code reviews, and repository management",
   "main": "dist/index.js",
